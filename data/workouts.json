@@ -8157,6 +8157,329 @@
         "Resistencia",
         "Esfuerzo constante"
       ]
+    },
+    {
+      "id": "2026-11-16-rodaje-aerobico-800",
+      "date": "2026-11-16",
+      "displayDate": "16/11/2026",
+      "kind": "log",
+      "title": "Rodaje aeróbico fácil",
+      "metrics": {
+        "distanceKm": 8,
+        "durationActive": "0:58:07",
+        "paceAvg": "7'16",
+        "hrAvg": 147,
+        "hrMax": 176,
+        "cadenceAvg": 162.83,
+        "elevationM": 83.73,
+        "caloriesKcal": 683.77,
+        "notes": "Samsung Health Data SDK (lectura directa). Tiempo transcurrido: 1:03:27. Duración original Samsung Health: 0:58:07. Ritmo medio derivado de la velocidad media original de Samsung Health. Buenas sensaciones. Lluvia intensa. Parciales por km recibidos: 7:22/130, 7:23/137, 7:22/151, 7:22/150, 7:05/149, 7:08/153, 7:04/158, 7:14/151. Las FC de los dos primeros km son anormalmente bajas frente al resto; km 3–8 promedian aproximadamente 7:13/km y 152 ppm.",
+        "sensations": "Buenas",
+        "shoe": "Nike Pegasus Trail 5 GTX",
+        "splits": [
+          {
+            "seg": 1,
+            "pace": "7:22"
+          },
+          {
+            "seg": 2,
+            "pace": "7:23"
+          },
+          {
+            "seg": 3,
+            "pace": "7:22"
+          },
+          {
+            "seg": 4,
+            "pace": "7:22"
+          },
+          {
+            "seg": 5,
+            "pace": "7:05"
+          },
+          {
+            "seg": 6,
+            "pace": "7:08"
+          },
+          {
+            "seg": 7,
+            "pace": "7:04"
+          },
+          {
+            "seg": 8,
+            "pace": "7:14"
+          }
+        ],
+        "subtype": "Rodaje aeróbico",
+        "type": "Rodaje"
+      }
+    },
+    {
+      "id": "2026-11-18-4x6-controlado-952",
+      "date": "2026-11-18",
+      "displayDate": "18/11/2026",
+      "kind": "log",
+      "title": "4×6 min controlados",
+      "metrics": {
+        "distanceKm": 9.52,
+        "durationActive": "1:03:30",
+        "paceAvg": "6'40",
+        "hrAvg": 162,
+        "hrMax": 184,
+        "cadenceAvg": 163.44,
+        "elevationM": 28.35,
+        "caloriesKcal": 793.1,
+        "notes": "Samsung Health Data SDK (lectura directa). Tiempo transcurrido: 1:08:03. Duración original Samsung Health: 1:03:30. Ritmo medio derivado de la velocidad media original de Samsung Health. Buenas sensaciones. Intervalos confirmados: calentamiento 2,00 km en 14:52 (7:26/km, FC 148); 6 min a 5:46/km, 1,03 km, FC 173; recuperación 2 min a 7:37/km, FC 166; 6 min a 5:48/km, 1,03 km, FC 170; recuperación 2 min a 7:09/km, FC 173; 6 min a 5:41/km, 1,05 km, FC 176; recuperación 2 min a 7:22/km, FC 170; 6 min a 5:45/km, 1,04 km, FC 171; recuperación 2 min a 7:00/km, FC 163; cierre 2,24 km en 16:37 (7:23/km, FC 156). Cuatro repeticiones regulares, sin caída final.",
+        "sensations": "Buenas",
+        "shoe": "Nike Pegasus 41",
+        "splits": [
+          {
+            "seg": 1,
+            "pace": "5:46"
+          },
+          {
+            "seg": 2,
+            "pace": "5:48"
+          },
+          {
+            "seg": 3,
+            "pace": "5:41"
+          },
+          {
+            "seg": 4,
+            "pace": "5:45"
+          }
+        ],
+        "subtype": "Calidad controlada 4×6 min",
+        "type": "Calidad"
+      }
+    },
+    {
+      "id": "2026-11-21-tirada-aerobica-1502",
+      "date": "2026-11-21",
+      "displayDate": "21/11/2026",
+      "kind": "log",
+      "title": "Tirada aeróbica 15 km",
+      "metrics": {
+        "distanceKm": 15.02,
+        "durationActive": "1:47:27",
+        "paceAvg": "7'09",
+        "hrAvg": 157,
+        "hrMax": 177,
+        "cadenceAvg": 163.35,
+        "elevationM": 118.86,
+        "caloriesKcal": 1273.22,
+        "notes": "Samsung Health Data SDK (lectura directa). Tiempo transcurrido: 1:55:32. Duración original Samsung Health: 1:47:27. Ritmo medio derivado de la velocidad media original de Samsung Health. Buenas sensaciones. Hubo tramos con mucho viento y aumentos de FC. Parciales 1–15: 6:59/147, 6:51/161, 7:10/155, 7:12/154, 7:08/162, 7:27/160, 7:12/160, 7:06/155, 7:18/154, 7:02/159, 6:58/157, 7:10/162, 7:18/158, 7:06/156, 7:14/158. Primeros 7 km ≈7:08/km y 157 ppm; últimos 7 km ≈7:09/km y 157,7 ppm: estabilidad excelente y deriva mínima pese a viento y desnivel.",
+        "sensations": "Buenas",
+        "shoe": "Nike Pegasus 41",
+        "splits": [
+          {
+            "seg": 1,
+            "pace": "6:59"
+          },
+          {
+            "seg": 2,
+            "pace": "6:51"
+          },
+          {
+            "seg": 3,
+            "pace": "7:10"
+          },
+          {
+            "seg": 4,
+            "pace": "7:12"
+          },
+          {
+            "seg": 5,
+            "pace": "7:08"
+          },
+          {
+            "seg": 6,
+            "pace": "7:27"
+          },
+          {
+            "seg": 7,
+            "pace": "7:12"
+          },
+          {
+            "seg": 8,
+            "pace": "7:06"
+          },
+          {
+            "seg": 9,
+            "pace": "7:18"
+          },
+          {
+            "seg": 10,
+            "pace": "7:02"
+          },
+          {
+            "seg": 11,
+            "pace": "6:58"
+          },
+          {
+            "seg": 12,
+            "pace": "7:10"
+          },
+          {
+            "seg": 13,
+            "pace": "7:18"
+          },
+          {
+            "seg": 14,
+            "pace": "7:06"
+          },
+          {
+            "seg": 15,
+            "pace": "7:14"
+          }
+        ],
+        "subtype": "Tirada aeróbica",
+        "type": "Tirada larga"
+      }
+    },
+    {
+      "id": "plan-2026-11-23-rodaje-aerobico",
+      "date": "2026-11-23",
+      "displayDate": "23/11/2026",
+      "kind": "plan",
+      "title": "Lunes · Rodaje aeróbico fácil",
+      "objective": "Consolidar la mejora aeróbica y absorber las dos últimas semanas de carga sin añadir fatiga innecesaria.",
+      "totalDistance": "8 km",
+      "intensity": "Fácil (RPE 3/10)",
+      "blocks": [
+        {
+          "name": "1) Km 1–2",
+          "tag": "blue",
+          "items": [
+            "Muy suaves",
+            "Dejar estabilizar FC y respiración"
+          ]
+        },
+        {
+          "name": "2) Km 3–8",
+          "tag": "green",
+          "items": [
+            "Conversación completa",
+            "Referencia de FC ~148–154 ppm si sale natural",
+            "Ritmo uniforme, sin progresión final"
+          ]
+        }
+      ],
+      "rules": [
+        "No perseguir ritmo.",
+        "Si el sensor tarda en estabilizarse, priorizar talk test.",
+        "Acabar fresco."
+      ],
+      "post": {
+        "title": "Dato útil",
+        "items": [
+          "Guardar parciales ritmo/FC para seguir comparando eficiencia."
+        ]
+      },
+      "techFocus": [
+        "Eficiencia aeróbica",
+        "Regularidad",
+        "Talk test"
+      ]
+    },
+    {
+      "id": "plan-2026-11-25-descarga-calidad-3x6",
+      "date": "2026-11-25",
+      "displayDate": "25/11/2026",
+      "kind": "plan",
+      "title": "Miércoles · 3×6 min controlados",
+      "objective": "Reducir temporalmente el volumen de calidad para asimilar el bloque, manteniendo contacto con ritmos vivos.",
+      "totalDistance": "~9 km",
+      "intensity": "Moderada controlada (RPE 6/10)",
+      "blocks": [
+        {
+          "name": "1) Calentamiento",
+          "tag": "blue",
+          "items": [
+            "2 km muy suaves",
+            "Respiración cómoda"
+          ]
+        },
+        {
+          "name": "2) Bloque principal",
+          "tag": "orange",
+          "items": [
+            "3 × 6 min",
+            "Ritmo orientativo ~5'45–5'55/km si sale natural",
+            "2 min de trote muy suave entre bloques",
+            "Buscar tres repeticiones regulares y cómodas"
+          ]
+        },
+        {
+          "name": "3) Enfriamiento",
+          "tag": "blue",
+          "items": [
+            "Trote suave hasta completar ~9 km"
+          ]
+        }
+      ],
+      "rules": [
+        "No acelerar por haber una repetición menos.",
+        "Mantener RPE ~6 y terminar con margen.",
+        "Si 5'45/km exige demasiado, dejar que el ritmo se acerque a 5'55–6'00/km."
+      ],
+      "post": {
+        "title": "Dato clave",
+        "items": [
+          "Guardar ritmo y FC de los tres bloques."
+        ]
+      },
+      "techFocus": [
+        "Asimilación",
+        "Regularidad",
+        "Control de esfuerzo"
+      ]
+    },
+    {
+      "id": "plan-2026-11-28-tirada-aerobica-15km",
+      "date": "2026-11-28",
+      "displayDate": "28/11/2026",
+      "kind": "plan",
+      "title": "Sábado · Tirada aeróbica 15 km",
+      "objective": "Consolidar la distancia de 15 km y confirmar que la estabilidad de FC del 21/11 es reproducible.",
+      "totalDistance": "15 km",
+      "intensity": "Aeróbico cómodo (RPE 3–4/10)",
+      "blocks": [
+        {
+          "name": "1) Km 1–3",
+          "tag": "blue",
+          "items": [
+            "Muy cómodos",
+            "Conversación completa"
+          ]
+        },
+        {
+          "name": "2) Km 4–15",
+          "tag": "green",
+          "items": [
+            "Esfuerzo estable",
+            "Referencia de FC ~148–155 ppm si sale natural",
+            "Sin objetivo de ritmo"
+          ]
+        }
+      ],
+      "rules": [
+        "Repetimos 15 km en vez de subir a 16 para consolidar.",
+        "Sin final rápido.",
+        "Con viento o desnivel, mantener esfuerzo y talk test antes que ritmo/FC exactos."
+      ],
+      "post": {
+        "title": "Análisis",
+        "items": [
+          "Comparar primeros y últimos 7 km para valorar deriva cardíaca."
+        ]
+      },
+      "techFocus": [
+        "Eficiencia aeróbica",
+        "Resistencia",
+        "Deriva cardíaca"
+      ]
     }
   ]
 }
