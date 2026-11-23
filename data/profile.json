@@ -7,14 +7,14 @@
     {
       "name": "Nike Pegasus 41",
       "role": "Principal (asfalto)",
-      "totalKm": 555.75,
+      "totalKm": 580.29,
       "replaceAtKm": 700,
       "active": true
     },
     {
       "name": "Nike Pegasus Trail 5 GTX",
       "role": "Trail / lluvia / senderismo",
-      "totalKm": 122.88,
+      "totalKm": 130.88,
       "replaceAtKm": 700,
       "active": true
     }
