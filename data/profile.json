@@ -7,7 +7,7 @@
     {
       "name": "Nike Pegasus 41",
       "role": "Principal (asfalto)",
-      "totalKm": 580.29,
+      "totalKm": 612.32,
       "replaceAtKm": 700,
       "active": true
     },
@@ -146,5 +146,5 @@
     "distance": "5 miles · ~8,05 km",
     "date": "17/02/2027"
   },
-  "longTermGoal": "Dublin Marathon 2027 · 24/10/2027"
+  "longTermGoal": "Dublin Marathon 2027 · 24/10/2027 (dorsal pendiente; alternativa por confirmar)"
 }
