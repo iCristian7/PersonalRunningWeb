@@ -45,7 +45,7 @@ class SamsungReader(context: Context) {
                     val id = "samsung:${point.uid}:${session.startTime}"
                     val pace = SamsungMetrics.secondsPerKm(session.meanSpeed?.toDouble())
                     val details = JSONObject()
-                        .put("reader_version", "0.10.0").put("provider", "samsung_sdk")
+                        .put("reader_version", "0.10.1").put("provider", "samsung_sdk")
                         .put("samsung_id", id).put("duration_basis", "samsung_session_duration")
                         .put("samsung_mean_speed_mps", session.meanSpeed ?: JSONObject.NULL)
                         .put("pace_avg_s_per_km", pace ?: JSONObject.NULL)

@@ -39,10 +39,17 @@ class MainActivity : ComponentActivity() {
         fun button(value: String, action: () -> Unit): Button = Button(this).apply {
             text = value; setOnClickListener { action() }; layout.addView(this); controls.add(this)
         }
-        text("Running Sync · 0.10.0", 26f)
+        text("Running Sync · 0.10.1", 26f)
         text("Métricas originales de Samsung Health → tu web. Duración, distancia, velocidad media, cadencia, desnivel, FC, calorías y notas disponibles en el SDK. No se solicitan rutas GPS ni se modifica Samsung Health.")
         status = text("Primero conecta Samsung Health y entra con tu cuenta de entrenos.")
         status.setTextIsSelectable(true)
+        button("Comprobar conexión con el servidor") {
+            runTask {
+                status.text = "Comprobando el servicio de acceso…"
+                cloud.checkConnection()
+                status.text = "El servicio de acceso responde correctamente. Ya puedes intentar entrar. Esta comprobación no valida tu cuenta ni envía tu contraseña."
+            }
+        }
         button("1. Conectar Samsung Health") {
             runTask {
                 val granted = SamsungReader(this).requestPermission(this)

@@ -15,7 +15,7 @@ class CloudClient {
     // This is a public client key. Access still requires a user session and row-level security.
     private val key = "sb_publishable_dU15zQA2xo7E_yIm4uemfA_X0Md0JMv"
 
-    private suspend fun request(path: String, body: String? = null, token: String? = null, upsert: Boolean = false): String = withContext(Dispatchers.IO) {
+    private suspend fun request(path: String, body: String? = null, token: String? = null, upsert: Boolean = false, operation: CloudOperation = CloudOperation.READ): String = withContext(Dispatchers.IO) {
         val connection = URI(base + path).toURL().openConnection() as HttpURLConnection
         try {
             connection.requestMethod = if (body == null) "GET" else "POST"
@@ -31,15 +31,12 @@ class CloudClient {
             }
             val status = connection.responseCode
             if (status !in 200..299) {
-                val code = try { JSONObject(connection.errorStream?.bufferedReader()?.use { it.readText() } ?: "{}").optString("code") } catch (_: Exception) { "" }
-                if (code == "PGRST204") throw IllegalStateException("Falta actualizar la tabla de Supabase. Ejecuta la migración 202610190001_workout_details.sql antes de sincronizar con esta versión.")
+                val code = try {
+                    val error = JSONObject(connection.errorStream?.bufferedReader()?.use { it.readText() } ?: "{}")
+                    error.optString("error_code").ifBlank { error.optString("code") }
+                } catch (_: Exception) { "" }
                 // Do not expose response bodies, tokens or health payloads in logs/errors.
-                throw IllegalStateException(when (status) {
-                    400, 401 -> "No se pudo autenticar o enviar los datos. Confirma el correo, revisa la contraseña y vuelve a entrar."
-                    403 -> "Acceso denegado. Comprueba los permisos de tu cuenta."
-                    404 -> "No se encuentra la tabla de entrenos. Comprueba la configuración de Supabase."
-                    else -> "El servidor no pudo completar la sincronización (HTTP $status). Puedes reintentar sin duplicar entrenos."
-                })
+                throw IllegalStateException(CloudErrors.message(status, code, operation))
             }
             connection.inputStream.bufferedReader().use { it.readText() }
         } finally { connection.disconnect() }
@@ -51,12 +48,16 @@ class CloudClient {
     }
 
     suspend fun signIn(email: String, password: String): CloudSession = session(request(
-        "/auth/v1/token?grant_type=password", JSONObject().put("email", email).put("password", password).toString()
+        "/auth/v1/token?grant_type=password", JSONObject().put("email", email).put("password", password).toString(), operation = CloudOperation.SIGN_IN
     ))
 
     suspend fun refresh(current: CloudSession): CloudSession = session(request(
-        "/auth/v1/token?grant_type=refresh_token", JSONObject().put("refresh_token", current.refreshToken).toString()
+        "/auth/v1/token?grant_type=refresh_token", JSONObject().put("refresh_token", current.refreshToken).toString(), operation = CloudOperation.REFRESH
     ))
+
+    suspend fun checkConnection() {
+        request("/auth/v1/health", operation = CloudOperation.CHECK)
+    }
 
     suspend fun upload(rows: List<JSONObject>, current: CloudSession) {
         if (rows.isEmpty()) return
@@ -93,7 +94,7 @@ class CloudClient {
         // Explicit user_id is checked by Supabase RLS against the access token.
         rows.groupBy { it.keys().asSequence().toList().sorted() }.values.forEach { group ->
             group.chunked(50).forEach { chunk ->
-                request("/rest/v1/synced_workouts?on_conflict=user_id,source,source_id", JSONArray(chunk).toString(), current.accessToken, true)
+                request("/rest/v1/synced_workouts?on_conflict=user_id,source,source_id", JSONArray(chunk).toString(), current.accessToken, true, CloudOperation.UPLOAD)
             }
         }
     }

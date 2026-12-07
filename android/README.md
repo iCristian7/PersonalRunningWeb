@@ -1,10 +1,10 @@
-# Running Sync · 0.10.0
+# Running Sync · 0.10.1
 
 App personal para sincronizar los resúmenes semanales de running desde Samsung Health con la cuenta privada de PersonalRunningWeb.
 
 ## Uso
 
-1. Instala `downloads/RunningSync-0.10.0.apk` sobre la versión anterior.
+1. Instala `downloads/RunningSync-0.10.1.apk` sobre la versión anterior.
 2. Pulsa **Conectar Samsung Health** y concede lectura de ejercicios.
 3. Entra con la misma cuenta de entrenos que utilizas en la web.
 4. Elige la semana y pulsa **Sincronizar semana**.
@@ -27,3 +27,9 @@ Esta app utiliza el SDK oficial de Samsung. La lectura requiere una app registra
 Abre `android/` con Android Studio. Requiere JDK 17 o posterior y Android SDK plataforma 36; el APK admite Android 14 o posterior. Copia el SDK oficial `samsung-health-data-api-1.1.0.aar` en `android/app/libs/`; no se distribuye en Git. Los avisos de código abierto del SDK se incluyen en los assets.
 
 Ejecuta `gradlew.bat :app:testDebugUnitTest :app:assembleDebug :app:lintDebug`. Conserva la misma clave de firma para instalar actualizaciones sobre la app existente.
+
+## Conexión e inicio de sesión
+
+El botón **Comprobar conexión con el servidor** consulta únicamente `/auth/v1/health`, sin correo, contraseña ni tokens de usuario. Un resultado correcto confirma disponibilidad del servicio desde ese móvil; no valida las credenciales ni el acceso a la base de datos.
+
+HTTP 525/526 indica un problema de TLS/certificado en el servicio o la ruta de conexión. La app muestra este caso separado de credenciales incorrectas y de una sincronización fallida, sin desactivar HTTPS o la validación de certificados. HTTP 540 identifica un proyecto pausado; 429 pide esperar antes de reintentar. Los errores de inicio, renovación de sesión, consulta y subida usan mensajes diferentes. Los cuerpos de error y los datos de autenticación no se muestran ni registran.

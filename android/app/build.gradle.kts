@@ -7,8 +7,8 @@ android {
         applicationId = "com.icristian7.runningsync"
         minSdk = 34
         targetSdk = 35
-        versionCode = 10
-        versionName = "0.10.0"
+        versionCode = 11
+        versionName = "0.10.1"
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
