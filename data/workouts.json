@@ -8794,6 +8794,233 @@
         "Eficiencia aeróbica",
         "Nutrición en tiradas largas"
       ]
+    },
+    {
+      "id": "2026-11-30-rodaje-aerobico-801",
+      "date": "2026-11-30",
+      "displayDate": "30/11/2026",
+      "kind": "log",
+      "title": "Rodaje aeróbico fácil",
+      "metrics": {
+        "distanceKm": 8.01,
+        "durationActive": "1:02:45",
+        "paceAvg": "7'50",
+        "hrAvg": 151,
+        "hrMax": 163,
+        "cadenceAvg": 161.53,
+        "elevationM": 29.61,
+        "caloriesKcal": 688.08,
+        "notes": "Samsung Health Data SDK (lectura directa). Tiempo transcurrido: 1:06:12. Duración original Samsung Health: 1:02:45. Ritmo medio derivado de la velocidad media original de Samsung Health. Buenas sensaciones. Parciales (ritmo/FC): 7:28/142, 8:03/150, 7:50/152, 8:12/155, 8:01/152, 7:43/153, 7:41/152, 7:35/155; tramo final 0,01 km, 0:07, ritmo mostrado 8:07/km y FC 156. Km 2–8 ~7:52/km y 153 ppm. Pausas habitualmente debidas a semáforos y cruces, según el corredor.",
+        "sensations": "Buenas",
+        "shoe": "Nike Pegasus Trail 5 GTX",
+        "splits": [
+          {
+            "seg": 1,
+            "pace": "7:28"
+          },
+          {
+            "seg": 2,
+            "pace": "8:03"
+          },
+          {
+            "seg": 3,
+            "pace": "7:50"
+          },
+          {
+            "seg": 4,
+            "pace": "8:12"
+          },
+          {
+            "seg": 5,
+            "pace": "8:01"
+          },
+          {
+            "seg": 6,
+            "pace": "7:43"
+          },
+          {
+            "seg": 7,
+            "pace": "7:41"
+          },
+          {
+            "seg": 8,
+            "pace": "7:35"
+          }
+        ],
+        "subtype": "Rodaje aeróbico",
+        "type": "Rodaje"
+      }
+    },
+    {
+      "id": "2026-12-02-tempo-4x6-956",
+      "date": "2026-12-02",
+      "displayDate": "02/12/2026",
+      "kind": "log",
+      "title": "4×6 min controlados",
+      "metrics": {
+        "distanceKm": 9.56,
+        "durationActive": "1:03:56",
+        "paceAvg": "6'41",
+        "hrAvg": 166,
+        "hrMax": 190,
+        "cadenceAvg": 164.94,
+        "elevationM": 30.38,
+        "caloriesKcal": 799.6,
+        "notes": "Samsung Health Data SDK (lectura directa). Tiempo transcurrido: 1:06:10. Duración original Samsung Health: 1:03:56. Ritmo medio derivado de la velocidad media original de Samsung Health. Buenas sensaciones. Intervalos de Samsung Health: calentamiento 2,00 km en 14:44, 7:22/km, FC 153; 6 min, 1,05 km, 5:39/km, FC 177; recuperación 2 min, 0,25 km, 7:43/km, FC 171; 6 min, 1,04 km, 5:44/km, FC 182; recuperación 2 min, 0,25 km, 7:53/km, FC 171; 6 min, 1,04 km, 5:46/km, FC 177; recuperación 2 min, 0,25 km, 7:48/km, FC 168; 6 min, 1,03 km, 5:46/km, FC 171; recuperación 2 min, 0,27 km, 7:14/km, FC 171; cierre 2,33 km en 17:11, 7:22/km, FC 162. Media de bloques ~5:44/km y 176,8 ppm frente a 172,5 ppm el 18/11; esfuerzo cardiovascular mayor, pico 190 sin traza que permita validarlo. Los tiempos de bloques suman 1:03:55 y las distancias mostradas 9,51 km; se conservan las métricas globales del SDK sin corregirlas.",
+        "sensations": "Buenas",
+        "shoe": "Nike Pegasus 41",
+        "splits": [
+          {
+            "seg": 1,
+            "pace": "5:39"
+          },
+          {
+            "seg": 2,
+            "pace": "5:44"
+          },
+          {
+            "seg": 3,
+            "pace": "5:46"
+          },
+          {
+            "seg": 4,
+            "pace": "5:46"
+          }
+        ],
+        "subtype": "Calidad controlada 4×6 min",
+        "type": "Calidad"
+      }
+    },
+    {
+      "id": "plan-2026-12-07-3x6-controlado",
+      "date": "2026-12-07",
+      "displayDate": "07/12/2026",
+      "kind": "plan",
+      "title": "Lunes · 3×6 min controlados",
+      "objective": "Mantener el estímulo de calidad con margen, tras una semana reducida y una sesión de FC elevada; adelantar calidad para dejar margen antes de la tirada del jueves.",
+      "totalDistance": "~8,5–9 km",
+      "intensity": "Moderada (RPE 5–6/10)",
+      "blocks": [
+        {
+          "name": "1) Calentamiento",
+          "tag": "blue",
+          "items": [
+            "2 km muy suaves; comprobar respiración y sensaciones"
+          ]
+        },
+        {
+          "name": "2) Bloque principal",
+          "tag": "orange",
+          "items": [
+            "3 × 6 min a ~5:50–6:00/km como referencia",
+            "2 min de trote muy suave entre repeticiones; el reloj añade también tras la tercera",
+            "Acabar con margen, sin perseguir el ritmo"
+          ]
+        },
+        {
+          "name": "3) Enfriamiento",
+          "tag": "blue",
+          "items": [
+            "2,7–3 km de trote suave; ajustar hasta ~8,5–9 km"
+          ]
+        }
+      ],
+      "rules": [
+        "Si no estás recuperado de la resaca o notas fatiga, hacer 7–8 km fáciles y omitir la calidad esta semana.",
+        "Si FC y esfuerzo son claramente más altos de lo habitual, aflojar o convertir en rodaje fácil. Si hay dolor torácico, mareo o falta de aire anormal, parar.",
+        "No compensar la tirada perdida."
+      ],
+      "post": {
+        "title": "Post-entreno",
+        "items": [
+          "Guardar intervalos, FC y RPE."
+        ]
+      },
+      "techFocus": [
+        "Control de esfuerzo",
+        "Regularidad",
+        "Preparación 5 millas"
+      ]
+    },
+    {
+      "id": "plan-2026-12-08-rodaje-recuperacion",
+      "date": "2026-12-08",
+      "displayDate": "08/12/2026",
+      "kind": "plan",
+      "title": "Martes · Rodaje fácil",
+      "objective": "Acumular base sin fatiga tras la sesión del lunes.",
+      "totalDistance": "7–8 km",
+      "intensity": "Muy fácil (RPE 2–3/10)",
+      "blocks": [
+        {
+          "name": "Rodaje",
+          "tag": "green",
+          "items": [
+            "Ritmo libre, conversación completa",
+            "FC orientativa ~145–150 ppm si sale natural",
+            "Sin aceleraciones ni activaciones"
+          ]
+        }
+      ],
+      "rules": [
+        "Si las piernas están cargadas, reducir a 5–6 km o descansar.",
+        "Miércoles descanso para llegar fresco al jueves."
+      ],
+      "post": {
+        "title": "Post-entreno",
+        "items": [
+          "Registrar ritmo/FC y sensaciones."
+        ]
+      },
+      "techFocus": [
+        "Recuperación",
+        "Eficiencia aeróbica"
+      ]
+    },
+    {
+      "id": "plan-2026-12-10-tirada-aerobica-15-16km",
+      "date": "2026-12-10",
+      "displayDate": "10/12/2026",
+      "kind": "plan",
+      "title": "Jueves · Tirada aeróbica 15–16 km",
+      "objective": "Adelantar la tirada larga por el viaje del viernes al domingo, retomando el volumen habitual sin compensar kilómetros perdidos.",
+      "totalDistance": "15–16 km",
+      "intensity": "Aeróbico fácil (RPE 3–4/10)",
+      "blocks": [
+        {
+          "name": "1) Km 1–3",
+          "tag": "blue",
+          "items": [
+            "Muy cómodos"
+          ]
+        },
+        {
+          "name": "2) Km 4–15/16",
+          "tag": "green",
+          "items": [
+            "Conversación completa, esfuerzo estable",
+            "FC orientativa ~148–155 ppm, ritmo libre",
+            "Sin aceleración final",
+            "Practicar hidratación y 30–45 g de hidratos por hora si se tolera"
+          ]
+        }
+      ],
+      "rules": [
+        "15 km como objetivo; ampliar a 16 solo si llegas fresco y te encuentras bien durante la sesión.",
+        "Si aparece fatiga, reducir a 12–14 km.",
+        "Viernes a domingo descanso por viaje."
+      ],
+      "post": {
+        "title": "Post-entreno",
+        "items": [
+          "Guardar parciales por km, FC, RPE y nutrición."
+        ]
+      },
+      "techFocus": [
+        "Resistencia",
+        "Eficiencia aeróbica",
+        "Nutrición"
+      ]
     }
   ]
 }
