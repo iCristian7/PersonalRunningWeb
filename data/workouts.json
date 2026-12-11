@@ -7591,7 +7591,7 @@
       "displayDate": "17/02/2027",
       "kind": "plan",
       "title": "🏁 Run the Night Dublin · 5 Mile",
-      "objective": "Primer objetivo de carrera de 2027 y referencia intermedia antes de la preparación específica para la Dublin Marathon.",
+      "objective": "Carrera intermedia durante la preparación de la primera maratón, Limerick, el 2 de mayo de 2027.",
       "totalDistance": "5 miles · ~8,05 km",
       "intensity": "Competición",
       "blocks": [
@@ -7616,13 +7616,13 @@
       ],
       "rules": [
         "No fijar todavía un objetivo definitivo de tiempo.",
-        "Usar enero y principios de febrero para decidir estrategia de carrera según entrenamientos recientes.",
-        "Esta carrera es un objetivo intermedio; el objetivo principal de 2027 sigue siendo la Dublin Marathon."
+        "Ajustar la estrategia según los entrenamientos de enero y febrero y la carga de maratón.",
+        "El objetivo principal es Limerick; adaptar la semana de competición y la recuperación para mantener continuidad."
       ],
       "post": {
         "title": "Después de la carrera",
         "items": [
-          "Usar el resultado para recalibrar ritmos de entrenamiento y objetivos de primavera."
+          "Valorar rendimiento y recuperación para ajustar los ritmos de preparación de Limerick."
         ]
       },
       "techFocus": [
@@ -9020,6 +9020,52 @@
         "Resistencia",
         "Eficiencia aeróbica",
         "Nutrición"
+      ]
+    },
+    {
+      "id": "race-2027-05-02-limerick-marathon",
+      "date": "2027-05-02",
+      "displayDate": "02/05/2027",
+      "kind": "plan",
+      "title": "🏁 Great Limerick Run · Maratón",
+      "objective": "Primera maratón. Inscripción confirmada por Cristian el 11/12/2026. Llegar preparado, sano y con experiencia en nutrición y gestión del esfuerzo.",
+      "totalDistance": "42,195 km",
+      "intensity": "Competición · objetivo principal",
+      "blocks": [
+        {
+          "name": "Objetivo provisional",
+          "tag": "orange",
+          "items": [
+            "Referencia inicial: 4:15:00 (~6:03/km), no objetivo definitivo.",
+            "Ajustar el tiempo y estrategia según la preparación y las tiradas largas de marzo y abril."
+          ]
+        },
+        {
+          "name": "Preparación",
+          "tag": "green",
+          "items": [
+            "Diciembre: consolidar base aeróbica.",
+            "Desde enero: preparación específica progresiva, valorando un cuarto día de carrera si la recuperación lo permite.",
+            "Practicar hidratación y nutrición; introducir semanas de descarga y reducción de carga antes de competir."
+          ]
+        }
+      ],
+      "rules": [
+        "Priorizar continuidad y salud sobre volumen o marca.",
+        "Adaptar el plan semanal a la recuperación y los entrenamientos reales.",
+        "No asumir que se ha indicado 4:15 en el formulario: es una referencia de entrenamiento."
+      ],
+      "post": {
+        "title": "Después de la carrera",
+        "items": [
+          "Recuperación progresiva y evaluación antes de decidir una segunda maratón."
+        ]
+      },
+      "techFocus": [
+        "Resistencia",
+        "Eficiencia aeróbica",
+        "Nutrición",
+        "Gestión del esfuerzo"
       ]
     }
   ]
