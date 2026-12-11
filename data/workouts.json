@@ -9175,8 +9175,8 @@
         "cadenceAvg": 162.63,
         "elevationM": 74.68,
         "caloriesKcal": 1341.57,
-        "notes": "Samsung Health Data SDK (lectura directa). Tiempo transcurrido: 2:07:34. Duración original Samsung Health: 2:03:38. Ritmo medio derivado de la velocidad media original de Samsung Health. Buenas sensaciones. Parciales (ritmo/FC): 7:23/136, 7:37/157, 8:16/156, 8:10/154, 8:16/154, 8:13/153, 8:07/149, 7:43/151, 7:21/151, 7:20/153, 7:13/151, 7:11/154, 7:26/155, 7:35/152, 7:43/158, 7:49/157; tramo final 0,01 km en 0:08, ritmo mostrado 12:28/km y FC 154. Primeros 8 km ~7:58/km y 151,3 ppm; últimos 8 km ~7:27/km y 153,9 ppm. Comparación descriptiva: terreno, cambios de ritmo y pausas impiden estimar deriva estricta. Km 15–16 muestran desaceleración y leve subida de FC. Sin datos de nutrición, hidratación ni condiciones ambientales. La suma de vueltas mostradas difiere unos segundos de la duración original; se conservan ambos.",
-        "sensations": "Buenas",
+        "notes": "Samsung Health Data SDK (lectura directa). Tiempo transcurrido: 2:07:34. Duración original Samsung Health: 2:03:38. Ritmo medio derivado de la velocidad media original de Samsung Health. Buenas sensaciones. Parciales (ritmo/FC): 7:23/136, 7:37/157, 8:16/156, 8:10/154, 8:16/154, 8:13/153, 8:07/149, 7:43/151, 7:21/151, 7:20/153, 7:13/151, 7:11/154, 7:26/155, 7:35/152, 7:43/158, 7:49/157; tramo final 0,01 km en 0:08, ritmo mostrado 12:28/km y FC 154. Primeros 8 km ~7:58/km y 151,3 ppm; últimos 8 km ~7:27/km y 153,9 ppm. Comparación descriptiva: terreno, cambios de ritmo y pausas impiden estimar deriva estricta. Km 15–16 muestran desaceleración y leve subida de FC. Información posterior del corredor: bajón de energía/cansancio alrededor del km 12 al volver al entorno urbano; tomó un gel sobre el km 13 (contenido de hidratos desconocido). No bebió agua. Podía mantener una conversación durante los 16 km. Piernas algo cansadas al acabar y al día siguiente, sin dolores. El tramo más rápido coincidió, según el corredor, con terreno más uniforme y tranquilo fuera de la ciudad, menos cruces, desniveles de acera y ruido. La fatiga puede tener varias causas; no se confirma hipoglucemia ni deshidratación. Temperatura y viento no confirmados. La suma de vueltas mostradas difiere unos segundos de la duración original; se conservan ambos.",
+        "sensations": "Buenas; conversación posible toda la tirada. Bajón alrededor del km 12; gel sobre el km 13. Piernas cansadas al terminar y al día siguiente, sin dolores.",
         "shoe": "Nike Pegasus Trail 5 GTX",
         "splits": [
           {
@@ -9364,19 +9364,21 @@
           "items": [
             "Conversación completa; FC orientativa ~148–155 ppm si sale natural",
             "Ritmo libre; sin final rápido",
-            "Practicar 30–45 g de hidratos por hora, comenzando durante los primeros 30–40 min; beber según sed y condiciones"
+            "Practicar 30–45 g de hidratos por hora desde el principio. Ejemplo con geles de 25 g: uno a los 30–35 min, otro a los 65–70 min y otro a los 100–105 min. Ajustar según etiqueta, tolerancia y duración. Llevar agua o planificar acceso a ella; beber según sed y tomar los geles con agua si así lo indica el fabricante."
           ]
         }
       ],
       "rules": [
         "16 km como objetivo; ampliar a 17 solo si llegas fresco y mantienes esfuerzo fácil, sin molestias.",
         "Si persiste fatiga, reducir a 14–15 km.",
-        "No perseguir FC o ritmo exactos en cuestas o viento."
+        "No perseguir FC o ritmo exactos en cuestas o viento.",
+        "No esperar a notar un bajón para tomar el primer gel. Elegir, si es posible, un tramo continuo con pocos cruces para valorar el esfuerzo con menos interferencias."
       ],
       "post": {
         "title": "Post-entreno",
         "items": [
-          "Guardar parciales, RPE, hidratación, hidratos consumidos y sensaciones musculares al día siguiente."
+          "Guardar parciales, RPE, hidratación, hidratos consumidos y sensaciones musculares al día siguiente.",
+          "Anotar gramos de hidratos por gel, minutos de toma, agua aproximada, tolerancia digestiva y si reaparece el bajón."
         ]
       },
       "techFocus": [
