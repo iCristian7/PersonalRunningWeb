@@ -9659,11 +9659,11 @@
       ]
     },
     {
-      "id": "plan-2026-12-26-tirada-suave-14km",
-      "date": "2026-12-26",
-      "displayDate": "26/12/2026",
+      "id": "plan-2026-12-27-tirada-suave-14km",
+      "date": "2026-12-27",
+      "displayDate": "27/12/2026",
       "kind": "plan",
-      "title": "Sábado · Tirada suave 14 km",
+      "title": "Domingo · Tirada suave 14 km",
       "objective": "Mantener la resistencia y practicar la alimentación durante la descarga.",
       "totalDistance": "14 km",
       "intensity": "Fácil (RPE 3–4/10)",
@@ -9686,7 +9686,7 @@
       ],
       "rules": [
         "Corre solo si estás recuperado y sin dolor. Para si aparecen molestias.",
-        "Puedes pasar la sesión al domingo 27 si lo necesitas."
+        "Descanso el sábado 26. Deja el lunes 28 para recuperarte y ajusta la siguiente semana."
       ],
       "post": {
         "title": "Post-entreno",
