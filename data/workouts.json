@@ -9572,33 +9572,34 @@
       }
     },
     {
-      "id": "plan-2026-12-21-regenerativo-6km",
-      "date": "2026-12-21",
-      "displayDate": "21/12/2026",
+      "id": "plan-2026-12-22-regenerativo-6km",
+      "date": "2026-12-22",
+      "displayDate": "22/12/2026",
       "kind": "plan",
-      "title": "Lunes · Rodaje regenerativo",
-      "objective": "Semana de descarga de 28 km. Comprobar la recuperación en terreno llano.",
+      "title": "Martes · Rodaje regenerativo (opcional)",
+      "objective": "Retomar la actividad de forma progresiva tras el descanso. Semana de descarga: máximo 28 km.",
       "totalDistance": "6 km",
       "intensity": "Muy fácil (RPE 2–3/10)",
       "blocks": [
         {
-          "name": "1) Primeros 10–15 min",
+          "name": "1) Prueba de 10–20 min",
           "tag": "blue",
           "items": [
-            "Trote muy suave. Comprueba cómo te encuentras."
+            "Trote muy suave, solo si te encuentras bien, sin fiebre y como máximo con síntomas leves nasales en mejoría."
           ]
         },
         {
-          "name": "2) Hasta completar 6 km",
+          "name": "2) Hasta completar 4–6 km",
           "tag": "green",
           "items": [
-            "Conversación cómoda, alrededor de 7:40–8:00/km si sale natural."
+            "Si todo va bien, continúa a ritmo cómodo y conversacional. Referencia 7:40–8:00/km, sin forzar."
           ]
         }
       ],
       "rules": [
-        "Descansa si hay dolor, fiebre o malestar general. Para si aparecen molestias.",
-        "Martes opcional de movilidad y fuerza suave si estás recuperado."
+        "Descansa el lunes 21. Si el martes sigues encontrándote mal, descansa también y no recuperes los kilómetros perdidos.",
+        "No entrenes con fiebre, malestar general, fatiga marcada, dolor o síntomas en el pecho. Detén la sesión si empeoras o notas una respuesta anormal al esfuerzo.",
+        "Comprueba cómo te encuentras durante las 24 horas siguientes."
       ],
       "post": {
         "title": "Post-entreno",
@@ -9611,46 +9612,39 @@
       ]
     },
     {
-      "id": "plan-2026-12-23-calidad-3x6",
-      "date": "2026-12-23",
-      "displayDate": "23/12/2026",
+      "id": "plan-2026-12-24-rodaje-controlado-8km",
+      "date": "2026-12-24",
+      "displayDate": "24/12/2026",
       "kind": "plan",
-      "title": "Miércoles · 3×6 min controlados",
-      "objective": "Reducir el trabajo de calidad a 18 minutos y terminar con margen.",
+      "title": "Jueves · Rodaje suave / calidad opcional",
+      "objective": "Priorizar una vuelta progresiva y adaptar la intensidad a la recuperación.",
       "totalDistance": "8 km",
-      "intensity": "Moderada y controlada",
+      "intensity": "Fácil; calidad solo si recuperación completa",
       "blocks": [
         {
-          "name": "1) Calentamiento",
-          "tag": "blue",
+          "name": "1) Rodaje suave",
+          "tag": "green",
           "items": [
-            "2 km suaves a 7:30–7:50/km."
+            "6–8 km a ritmo conversacional, 7:30–8:00/km orientativos."
           ]
         },
         {
-          "name": "2) 3 × 6 min",
+          "name": "2) Alternativa si estás totalmente recuperado",
           "tag": "orange",
           "items": [
-            "Ritmo orientativo de 6:00–6:10/km.",
-            "Entre bloques, 2 min de trote suave a 7:30–8:00/km."
-          ]
-        },
-        {
-          "name": "3) Enfriamiento",
-          "tag": "blue",
-          "items": [
-            "Trote muy suave hasta completar 8 km."
+            "2 km de calentamiento suave. Solo si la salida del martes y las 24 h posteriores fueron normales: 3 × 6 min a 6:00–6:10/km, con 2 min de trote suave entre bloques.",
+            "Enfriamiento hasta completar un máximo de 8 km."
           ]
         }
       ],
       "rules": [
-        "Solo si estás recuperado y el lunes y el martes transcurrieron sin molestias.",
-        "Si no estás para hacer series, opta por un rodaje corto y fácil si te encuentras bien, o descansa."
+        "Si todavía quedan síntomas leves, evita las series; haz un rodaje corto y suave solo si te encuentras bien. Si persiste el malestar, descansa.",
+        "No compenses sesiones perdidas. Viernes y sábado de descanso."
       ],
       "post": {
         "title": "Post-entreno",
         "items": [
-          "Registra ritmo, pulso y esfuerzo en cada bloque."
+          "Registra sensaciones y esfuerzo; si realizas los bloques, guarda ritmo y FC de cada uno."
         ]
       },
       "techFocus": [
@@ -9685,8 +9679,9 @@
         }
       ],
       "rules": [
-        "Corre solo si estás recuperado y sin dolor. Para si aparecen molestias.",
-        "Descanso el sábado 26. Deja el lunes 28 para recuperarte y ajusta la siguiente semana."
+        "Realiza la tirada solo si estás recuperado, sin dolor y ambas sesiones anteriores se toleraron bien, también al día siguiente.",
+        "Si la recuperación ha sido más lenta, reduce a 10–12 km suaves o descansa si todavía no te encuentras bien.",
+        "Descanso el viernes 25 y sábado 26. Deja el lunes 28 para recuperarte y ajusta la siguiente semana."
       ],
       "post": {
         "title": "Post-entreno",
