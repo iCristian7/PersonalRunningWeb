@@ -9709,10 +9709,36 @@
         "cadenceAvg": 161.17,
         "elevationM": 24.29,
         "caloriesKcal": 501.63,
-        "notes": "Samsung Health Data SDK (lectura directa). Tiempo transcurrido: 0:48:11. Duración original de Samsung Health: 0:47:09. Ritmo medio según velocidad media original. Distancia y ritmo dentro de lo previsto. Sin parciales ni RPE aportados.",
+        "notes": "Samsung Health Data SDK (lectura directa). Tiempo transcurrido: 0:48:11. Duración original de Samsung Health: 0:47:09. Ritmo medio según velocidad media original. Parciales por km (ritmo/FC): 7:12/143, 7:58/150, 8:01/151, 8:08/153, 7:47/150, 7:58/153. Los km 2–6 promedian 7:58/km y 151 ppm. La captura incluye un tramo final de 0:02 con 0,00 km mostrados y FC 149. Suma de vueltas 47:06. Se conserva la duración del SDK.",
         "shoe": "Nike Pegasus Trail 5 GTX",
         "subtype": "Rodaje aeróbico suave",
-        "type": "Rodaje"
+        "type": "Rodaje",
+        "splits": [
+          {
+            "seg": 1,
+            "pace": "7:12"
+          },
+          {
+            "seg": 2,
+            "pace": "7:58"
+          },
+          {
+            "seg": 3,
+            "pace": "8:01"
+          },
+          {
+            "seg": 4,
+            "pace": "8:08"
+          },
+          {
+            "seg": 5,
+            "pace": "7:47"
+          },
+          {
+            "seg": 6,
+            "pace": "7:58"
+          }
+        ]
       }
     },
     {
@@ -9720,7 +9746,7 @@
       "date": "2026-12-24",
       "displayDate": "24/12/2026",
       "kind": "log",
-      "title": "Entrenamiento de 8 km",
+      "title": "3×6 min controlados",
       "metrics": {
         "distanceKm": 8.06,
         "durationActive": "0:54:24",
@@ -9730,11 +9756,25 @@
         "cadenceAvg": 163.26,
         "elevationM": 65.96,
         "caloriesKcal": 670.14,
-        "notes": "Samsung Health Data SDK (lectura directa). Tiempo transcurrido: 0:57:13. Duración original de Samsung Health: 0:54:24. Ritmo medio según velocidad media original. No consta si se ejecutaron los 3 × 6 min previstos o fue un rodaje continuo. No se inventan intervalos.",
+        "notes": "Samsung Health Data SDK (lectura directa). Tiempo transcurrido: 0:57:13. Duración original de Samsung Health: 0:54:24. Ritmo medio según velocidad media original. Bloques de 6 min (ritmo/FC): 5:54/168, 5:59/168, 5:56/168. Calentamiento 2,00 km en 14:37 a 7:18/km, FC 144. Distancias de los bloques: 1,01, 1,00 y 1,01 km. Recuperaciones de 2 min tras cada bloque: 0,26 km a 7:41/km y 160 ppm, 0,26 km a 7:27/km y 166 ppm, 0,29 km a 6:49/km y 171 ppm. Enfriamiento 2,20 km en 15:46 a 7:08/km y 157 ppm. Intervalos visibles: 8,03 km y 54:23. Se conservan los totales del SDK.",
         "sensations": "Piernas ligeramente cansadas al inicio; sensación desapareció enseguida.",
         "shoe": "Nike Pegasus Trail 5 GTX",
-        "subtype": "Running (estructura pendiente de confirmar)",
-        "type": "Rodaje"
+        "subtype": "Calidad controlada 3×6 min",
+        "type": "Calidad",
+        "splits": [
+          {
+            "seg": 1,
+            "pace": "5:54"
+          },
+          {
+            "seg": 2,
+            "pace": "5:59"
+          },
+          {
+            "seg": 3,
+            "pace": "5:56"
+          }
+        ]
       }
     },
     {
@@ -9752,11 +9792,69 @@
         "cadenceAvg": 161.57,
         "elevationM": 114.47,
         "caloriesKcal": 1164.58,
-        "notes": "Samsung Health Data SDK (lectura directa). Tiempo transcurrido: 1:46:08. Duración original de Samsung Health: 1:40:57. Ritmo medio según velocidad media original. Sin parciales, RPE ni datos de nutrición o hidratación aportados.",
+        "notes": "Samsung Health Data SDK (lectura directa). Tiempo transcurrido: 1:46:08. Duración original de Samsung Health: 1:40:57. Ritmo medio según velocidad media original. Parciales por km (ritmo/FC): 6:52/144, 6:56/155, 7:09/158, 7:26/158, 7:24/159, 7:24/161, 7:14/160, 7:05/157, 7:32/155, 7:12/159, 7:16/158, 7:23/161, 7:07/156, 6:46/157. Km 1–7 en 50:25 y km 8–14 en 50:21. Último km en 6:46 a 157 ppm. La captura incluye un tramo final de 0:02 con 0,00 km mostrados y FC 155. Suma de vueltas 1:40:48. Se conserva la duración del SDK. Esfuerzo percibido, hidratación y geles sin confirmar.",
         "sensations": "Piernas frescas al finalizar.",
         "shoe": "Nike Pegasus Trail 5 GTX",
         "subtype": "Tirada aeróbica",
-        "type": "Tirada larga"
+        "type": "Tirada larga",
+        "splits": [
+          {
+            "seg": 1,
+            "pace": "6:52"
+          },
+          {
+            "seg": 2,
+            "pace": "6:56"
+          },
+          {
+            "seg": 3,
+            "pace": "7:09"
+          },
+          {
+            "seg": 4,
+            "pace": "7:26"
+          },
+          {
+            "seg": 5,
+            "pace": "7:24"
+          },
+          {
+            "seg": 6,
+            "pace": "7:24"
+          },
+          {
+            "seg": 7,
+            "pace": "7:14"
+          },
+          {
+            "seg": 8,
+            "pace": "7:05"
+          },
+          {
+            "seg": 9,
+            "pace": "7:32"
+          },
+          {
+            "seg": 10,
+            "pace": "7:12"
+          },
+          {
+            "seg": 11,
+            "pace": "7:16"
+          },
+          {
+            "seg": 12,
+            "pace": "7:23"
+          },
+          {
+            "seg": 13,
+            "pace": "7:07"
+          },
+          {
+            "seg": 14,
+            "pace": "6:46"
+          }
+        ]
       }
     },
     {
