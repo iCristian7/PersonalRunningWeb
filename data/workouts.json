@@ -9693,6 +9693,183 @@
         "Resistencia",
         "Nutrición"
       ]
+    },
+    {
+      "id": "2026-12-22-rodaje-regenerativo-600",
+      "date": "2026-12-22",
+      "displayDate": "22/12/2026",
+      "kind": "log",
+      "title": "Rodaje regenerativo",
+      "metrics": {
+        "distanceKm": 6,
+        "durationActive": "0:47:09",
+        "paceAvg": "7'51",
+        "hrAvg": 150,
+        "hrMax": 164,
+        "cadenceAvg": 161.17,
+        "elevationM": 24.29,
+        "caloriesKcal": 501.63,
+        "notes": "Samsung Health Data SDK (lectura directa). Tiempo transcurrido: 0:48:11. Duración original de Samsung Health: 0:47:09. Ritmo medio según velocidad media original. Distancia y ritmo dentro de lo previsto. Sin parciales ni RPE aportados.",
+        "shoe": "Nike Pegasus Trail 5 GTX",
+        "subtype": "Rodaje aeróbico suave",
+        "type": "Rodaje"
+      }
+    },
+    {
+      "id": "2026-12-24-running-806",
+      "date": "2026-12-24",
+      "displayDate": "24/12/2026",
+      "kind": "log",
+      "title": "Entrenamiento de 8 km",
+      "metrics": {
+        "distanceKm": 8.06,
+        "durationActive": "0:54:24",
+        "paceAvg": "6'45",
+        "hrAvg": 158,
+        "hrMax": 181,
+        "cadenceAvg": 163.26,
+        "elevationM": 65.96,
+        "caloriesKcal": 670.14,
+        "notes": "Samsung Health Data SDK (lectura directa). Tiempo transcurrido: 0:57:13. Duración original de Samsung Health: 0:54:24. Ritmo medio según velocidad media original. No consta si se ejecutaron los 3 × 6 min previstos o fue un rodaje continuo. No se inventan intervalos.",
+        "sensations": "Piernas ligeramente cansadas al inicio; sensación desapareció enseguida.",
+        "shoe": "Nike Pegasus Trail 5 GTX",
+        "subtype": "Running (estructura pendiente de confirmar)",
+        "type": "Rodaje"
+      }
+    },
+    {
+      "id": "2026-12-27-tirada-aerobica-1400",
+      "date": "2026-12-27",
+      "displayDate": "27/12/2026",
+      "kind": "log",
+      "title": "Tirada aeróbica 14 km",
+      "metrics": {
+        "distanceKm": 14,
+        "durationActive": "1:40:57",
+        "paceAvg": "7'13",
+        "hrAvg": 157,
+        "hrMax": 176,
+        "cadenceAvg": 161.57,
+        "elevationM": 114.47,
+        "caloriesKcal": 1164.58,
+        "notes": "Samsung Health Data SDK (lectura directa). Tiempo transcurrido: 1:46:08. Duración original de Samsung Health: 1:40:57. Ritmo medio según velocidad media original. Sin parciales, RPE ni datos de nutrición o hidratación aportados.",
+        "sensations": "Piernas frescas al finalizar.",
+        "shoe": "Nike Pegasus Trail 5 GTX",
+        "subtype": "Tirada aeróbica",
+        "type": "Tirada larga"
+      }
+    },
+    {
+      "id": "plan-2026-12-29-rodaje-suave-6-7km",
+      "date": "2026-12-29",
+      "displayDate": "29/12/2026",
+      "kind": "plan",
+      "title": "Martes · Rodaje suave",
+      "objective": "Vuelta progresiva al volumen; semana de 27–31 km como máximo previsto.",
+      "totalDistance": "6–7 km",
+      "intensity": "Fácil (RPE 2–3/10)",
+      "blocks": [
+        {
+          "name": "1) Primeros 10–20 min",
+          "tag": "blue",
+          "items": [
+            "Trote muy suave; evaluar respuesta."
+          ]
+        },
+        {
+          "name": "2) Completar 6–7 km si estás bien",
+          "tag": "green",
+          "items": [
+            "Ritmo orientativo 7:35–8:00/km y FC 145–153 ppm si sale natural. Terreno llano."
+          ]
+        }
+      ],
+      "rules": [
+        "Descansa el lunes 28. Entrena solo si te encuentras bien y estás en clara mejoría, sin fiebre, malestar general, fatiga importante ni síntomas torácicos.",
+        "Detén el entrenamiento si hay dolor, mareo, falta de aire anormal, palpitaciones o empeoramiento. No compenses sesiones perdidas."
+      ],
+      "post": {
+        "title": "Post-entreno",
+        "items": [
+          "Anota RPE, sensaciones y recuperación durante las siguientes 24 h."
+        ]
+      },
+      "techFocus": [
+        "Recuperación",
+        "Eficiencia aeróbica"
+      ]
+    },
+    {
+      "id": "plan-2026-12-31-rodaje-aerobico-7-8km",
+      "date": "2026-12-31",
+      "displayDate": "31/12/2026",
+      "kind": "plan",
+      "title": "Jueves · Rodaje aeróbico",
+      "objective": "Consolidar el volumen de forma progresiva; eliminar las series esta semana.",
+      "totalDistance": "7–8 km",
+      "intensity": "Fácil (RPE 3/10)",
+      "blocks": [
+        {
+          "name": "1) Rodaje continuo",
+          "tag": "green",
+          "items": [
+            "7:25–7:50/km orientativos. Conversación cómoda. Sin series ni aceleración final."
+          ]
+        }
+      ],
+      "rules": [
+        "Solo si la salida anterior y las siguientes 24 h fueron normales. Si no te has recuperado, acorta o descansa.",
+        "Descanso el miércoles y el viernes."
+      ],
+      "post": {
+        "title": "Post-entreno",
+        "items": [
+          "Anota parciales, pulso, RPE y sensaciones."
+        ]
+      },
+      "techFocus": [
+        "Resistencia aeróbica"
+      ]
+    },
+    {
+      "id": "plan-2027-01-02-tirada-aerobica-14-16km",
+      "date": "2027-01-02",
+      "displayDate": "02/01/2027",
+      "kind": "plan",
+      "title": "Sábado · Tirada aeróbica 14–16 km",
+      "objective": "Retomar la resistencia de forma gradual tras la descarga.",
+      "totalDistance": "14–16 km",
+      "intensity": "Fácil (RPE 3–4/10)",
+      "blocks": [
+        {
+          "name": "1) 14–16 km a ritmo conversacional",
+          "tag": "green",
+          "items": [
+            "7:25–7:50/km orientativos. 16 km solo si estás recuperado y sin molestias. Sin aceleración final."
+          ]
+        },
+        {
+          "name": "2) Nutrición e hidratación",
+          "tag": "blue",
+          "items": [
+            "HIGH5 sin cafeína en los minutos 30, 60 y 90 si la duración lo permite. Lleva agua y bebe según sed y condiciones."
+          ]
+        }
+      ],
+      "rules": [
+        "Solo si estás recuperado y las sesiones previas se toleraron bien, también al día siguiente. Si no, acorta o descansa.",
+        "Si es necesario, trasladar al domingo 3 y descansar el lunes 4."
+      ],
+      "post": {
+        "title": "Post-entreno",
+        "items": [
+          "Registrar parciales, RPE, hidratación, geles, tolerancia y recuperación al día siguiente."
+        ]
+      },
+      "techFocus": [
+        "Resistencia",
+        "Nutrición"
+      ]
     }
   ]
 }
