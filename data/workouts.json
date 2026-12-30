@@ -9862,111 +9862,94 @@
       "date": "2026-12-29",
       "displayDate": "29/12/2026",
       "kind": "plan",
-      "title": "Martes · Rodaje suave",
-      "objective": "Vuelta progresiva al volumen; semana de 27–31 km como máximo previsto.",
-      "totalDistance": "6–7 km",
-      "intensity": "Fácil (RPE 2–3/10)",
+      "title": "Martes · Rodaje no realizado",
+      "objective": "Sesión prevista de 6–7 km omitida. Sin recuperar kilómetros.",
+      "totalDistance": "0 km",
+      "intensity": "Descanso",
       "blocks": [
         {
-          "name": "1) Primeros 10–20 min",
+          "name": "Descanso",
           "tag": "blue",
           "items": [
-            "Trote muy suave; evaluar respuesta."
-          ]
-        },
-        {
-          "name": "2) Completar 6–7 km si estás bien",
-          "tag": "green",
-          "items": [
-            "Ritmo orientativo 7:35–8:00/km y FC 145–153 ppm si sale natural. Terreno llano."
+            "Descanso el martes 29 y el miércoles 30."
           ]
         }
       ],
       "rules": [
-        "Descansa el lunes 28. Entrena solo si te encuentras bien y estás en clara mejoría, sin fiebre, malestar general, fatiga importante ni síntomas torácicos.",
-        "Detén el entrenamiento si hay dolor, mareo, falta de aire anormal, palpitaciones o empeoramiento. No compenses sesiones perdidas."
+        "Sin objetivo de kilometraje semanal."
       ],
       "post": {
-        "title": "Post-entreno",
+        "title": "Siguiente paso",
         "items": [
-          "Anota RPE, sensaciones y recuperación durante las siguientes 24 h."
+          "Valorar el jueves una vuelta suave."
         ]
       },
       "techFocus": [
-        "Recuperación",
-        "Eficiencia aeróbica"
+        "Recuperación"
       ]
     },
     {
-      "id": "plan-2026-12-31-rodaje-aerobico-7-8km",
+      "id": "plan-2026-12-31-prueba-suave",
       "date": "2026-12-31",
       "displayDate": "31/12/2026",
       "kind": "plan",
-      "title": "Jueves · Rodaje aeróbico",
-      "objective": "Consolidar el volumen de forma progresiva; eliminar las series esta semana.",
-      "totalDistance": "7–8 km",
-      "intensity": "Fácil (RPE 3/10)",
+      "title": "Jueves · Prueba opcional de 10–20 min",
+      "objective": "Comprobar sensaciones sin perseguir kilómetros.",
+      "totalDistance": "Por tiempo",
+      "intensity": "Muy fácil (2–3/10)",
       "blocks": [
         {
-          "name": "1) Rodaje continuo",
+          "name": "10–20 min en llano",
           "tag": "green",
           "items": [
-            "7:25–7:50/km orientativos. Conversación cómoda. Sin series ni aceleración final."
+            "Alterna caminar y trotar a ritmo de conversación. Termina a los 20 min como máximo."
           ]
         }
       ],
       "rules": [
-        "Solo si la salida anterior y las siguientes 24 h fueron normales. Si no te has recuperado, acorta o descansa.",
-        "Descanso el miércoles y el viernes."
+        "Solo con clara mejoría, energía habitual y sin fiebre ni síntomas en el pecho. Si no, descansa.",
+        "Para si aparecen molestias o un esfuerzo inusual. Descanso el viernes."
       ],
       "post": {
-        "title": "Post-entreno",
+        "title": "Después de correr",
         "items": [
-          "Anota parciales, pulso, RPE y sensaciones."
+          "Valora cómo te encuentras al terminar y durante las 24 horas siguientes."
         ]
       },
       "techFocus": [
-        "Resistencia aeróbica"
+        "Recuperación"
       ]
     },
     {
-      "id": "plan-2027-01-02-tirada-aerobica-14-16km",
+      "id": "plan-2027-01-02-rodaje-suave",
       "date": "2027-01-02",
       "displayDate": "02/01/2027",
       "kind": "plan",
-      "title": "Sábado · Tirada aeróbica 14–16 km",
-      "objective": "Retomar la resistencia de forma gradual tras la descarga.",
-      "totalDistance": "14–16 km",
-      "intensity": "Fácil (RPE 3–4/10)",
+      "title": "Sábado · Rodaje opcional de 25–40 min",
+      "objective": "Retomar el rodaje sin tirada larga.",
+      "totalDistance": "Por tiempo",
+      "intensity": "Muy fácil (2–3/10)",
       "blocks": [
         {
-          "name": "1) 14–16 km a ritmo conversacional",
+          "name": "Rodaje conversacional",
           "tag": "green",
           "items": [
-            "7:25–7:50/km orientativos. 16 km solo si estás recuperado y sin molestias. Sin aceleración final."
-          ]
-        },
-        {
-          "name": "2) Nutrición e hidratación",
-          "tag": "blue",
-          "items": [
-            "HIGH5 sin cafeína en los minutos 30, 60 y 90 si la duración lo permite. Lleva agua y bebe según sed y condiciones."
+            "25–40 min muy suaves solo si estás recuperado y la prueba del jueves y las 24 horas posteriores fueron normales."
           ]
         }
       ],
       "rules": [
-        "Solo si estás recuperado y las sesiones previas se toleraron bien, también al día siguiente. Si no, acorta o descansa.",
-        "Si es necesario, trasladar al domingo 3 y descansar el lunes 4."
+        "Si el jueves descansaste y ya te encuentras bien, empieza por la prueba de 10–20 min. Si no, descansa.",
+        "Domingo de descanso. Sin series ni kilómetros pendientes."
       ],
       "post": {
-        "title": "Post-entreno",
+        "title": "Después de correr",
         "items": [
-          "Registrar parciales, RPE, hidratación, geles, tolerancia y recuperación al día siguiente."
+          "Valora cómo te encuentras al terminar y durante las 24 horas siguientes."
         ]
       },
       "techFocus": [
-        "Resistencia",
-        "Nutrición"
+        "Recuperación"
       ]
     }
   ]
